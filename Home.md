@@ -8,3 +8,4 @@ There is a movie API which I have used from the lab solution.
 
 ![image](https://github.com/G00410424/my_mobileapp_project/assets/123736252/b9ff32d3-5174-4d1f-9a2b-8de99c80cf8b)
 
+![image](https://github.com/G00410424/my_mobileapp_project/assets/123736252/07eaff96-7c0a-40f7-b82f-5bc4109fdfaf)
